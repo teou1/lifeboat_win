@@ -19,7 +19,7 @@ arrows to navigate. In the GUI apps there is "Alt+F" as a shortcut for the appli
 
 You can use usb drives if needed. Avoid modifying nonenglish named files and folders - 
 the support for unicode is stripped, copy will error out trying to copy them, but you can still
-copy through notepad open dialog or use robocopy from the terminal to copy the parent folder. 
+copy through notepad open dialog or use copy from the terminal to copy the parent folder. 
 
 Do not forget to safely remove usb drives after use - for this, you have two options:
 diskpart, list volume, select volume XX, remove all dismount, exit. Then disconnect the usb.
