@@ -17,8 +17,7 @@ Shift+F10 on a selected item opens the context menu. Backspace goes a directory 
 in the open dialog. Actually, through the Notepad open dialog you have a primitive gui file manager. Note
 that if you copy or paste file with CTRL+C, CTRL+V the folder contents does not refresh automatically,
 until you go out and in again. As said, very primitive. Can still be very useful to copy files with 
-nonlatin characters in the name, since you cannot do it in the command line. Alternatively, use robocopy
-from the command line on the parent folder, this also works.
+nonlatin characters in the name, since you cannot do it in the command line. 
 
 Dialogs of programs - open file or save file, properties: 
 Move  between areas with Tab or Shift+tab, within areas with the arrows, toggle or select with the 
