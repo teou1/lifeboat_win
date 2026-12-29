@@ -6,7 +6,7 @@ echo Shown are only latin layouts because you may need to type windows commands.
 echo Keyboard layout does not really matter, all basic functions are contolled with numbers.
 echo You will want to change it if you want to rename files, change registry or take notes, for example.
 echo Note that international support is limited, do not copy a directory or file with non-latin 
-echo characters directly (you cannot) but instead the parent directory with the robocopy command.
+echo characters directly (you cannot) but instead copy the parent directory if it is in latin script.
 echo ===================================================================================================
 echo [01] Albanian                   [30] Hungarian                  [59] Scottish Gaelic               
 echo [02] Azeri Latin                [31] Hungarian 101-key          [60] Serbian (Latin)               
